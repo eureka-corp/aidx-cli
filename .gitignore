@@ -1,0 +1,15 @@
+# Compiled binary
+/aidx
+
+# Test / coverage output
+c.out
+*.out
+coverage.txt
+
+# GoReleaser output
+/dist/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/

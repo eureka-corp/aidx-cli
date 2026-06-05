@@ -1,0 +1,67 @@
+version: 2
+
+project_name: aidx
+
+before:
+  hooks:
+    - go mod tidy
+
+builds:
+  - main: ./main.go
+    binary: aidx
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - darwin
+      - linux
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w
+      - -X github.com/xgarcia/aidx-cli/pkg.BuildVersion={{.Version}}
+      - -X github.com/xgarcia/aidx-cli/pkg.BuildCommit={{.ShortCommit}}
+      - -X github.com/xgarcia/aidx-cli/pkg.BuildTime={{.Timestamp}}
+
+archives:
+  - # tar.gz everywhere except Windows, which gets a zip.
+    # Name matches install.sh: aidx_<version>_<os>_<arch>.<ext>
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+
+checksum:
+  name_template: "checksums.txt"
+
+snapshot:
+  version_template: "{{ .Tag }}-next"
+
+release:
+  extra_files:
+    - glob: install.sh
+  header: |
+    ## aidx CLI {{ .Tag }}
+
+    Track your AI coding tool usage from the terminal.
+
+    ### Install
+    ```bash
+    curl -fsSL https://raw.githubusercontent.com/xgarcia/aidx-cli/main/install.sh | bash
+    ```
+  footer: |
+    ---
+    **Full Changelog**: https://github.com/xgarcia/aidx-cli/compare/{{ .PreviousTag }}...{{ .Tag }}
+
+changelog:
+  sort: asc
+  groups:
+    - title: "New Features"
+      regexp: '^.*?feat(\(.+\))??!?:.+$'
+      order: 0
+    - title: "Bug Fixes"
+      regexp: '^.*?fix(\(.+\))??!?:.+$'
+      order: 1
+    - title: "Other"
+      order: 999
