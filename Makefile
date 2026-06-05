@@ -30,6 +30,6 @@ test:
 	go test -coverprofile c.out -v ./...
 
 release-snapshot:
-	go run github.com/goreleaser/goreleaser@v2 --snapshot --skip=publish --clean
+	go run github.com/goreleaser/goreleaser/v2@latest release --snapshot --skip=publish --clean
 
 .PHONY: build install lint lint-fix test release-snapshot
