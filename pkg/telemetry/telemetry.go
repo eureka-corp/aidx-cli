@@ -12,7 +12,7 @@ import (
 	"time"
 
 	"github.com/posthog/posthog-go"
-	"github.com/xgarcia/aidx-cli/pkg/config"
+	"github.com/eureka-corp/aidx-cli/pkg/config"
 )
 
 const (

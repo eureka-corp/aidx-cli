@@ -15,8 +15,8 @@ import (
 	"github.com/logrusorgru/aurora/v3"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
-	"github.com/xgarcia/aidx-cli/pkg/config"
-	"github.com/xgarcia/aidx-cli/pkg/output"
+	"github.com/eureka-corp/aidx-cli/pkg/config"
+	"github.com/eureka-corp/aidx-cli/pkg/output"
 )
 
 type initResponse struct {

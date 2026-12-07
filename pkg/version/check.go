@@ -9,7 +9,7 @@ import (
 
 	"github.com/blang/semver/v4"
 	"github.com/creativeprojects/go-selfupdate"
-	"github.com/xgarcia/aidx-cli/pkg/config"
+	"github.com/eureka-corp/aidx-cli/pkg/config"
 )
 
 const cacheTTL = 24 * time.Hour
@@ -77,7 +77,7 @@ func fetchLatest() (string, error) {
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 	defer cancel()
 
-	release, found, err := updater.DetectLatest(ctx, selfupdate.NewRepositorySlug("xgarcia", "aidx"))
+	release, found, err := updater.DetectLatest(ctx, selfupdate.NewRepositorySlug("eureka-corp", "aidx-cli"))
 	if err != nil || !found {
 		return "", err
 	}

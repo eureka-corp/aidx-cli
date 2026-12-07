@@ -5,7 +5,7 @@ BUILD_TIME := $(shell date +%s)
 .DEFAULT_GOAL := build
 
 INSTALL_DIR ?= $(HOME)/.local/bin
-LDFLAGS_PKG = github.com/xgarcia/aidx-cli/pkg
+LDFLAGS_PKG = github.com/eureka-corp/aidx-cli/pkg
 LDFLAGS = -X $(LDFLAGS_PKG).BuildVersion=$(LATEST_VERSION) \
           -X $(LDFLAGS_PKG).BuildCommit=$(COMMIT) \
           -X $(LDFLAGS_PKG).BuildTime=$(BUILD_TIME)

@@ -1,4 +1,4 @@
-module github.com/xgarcia/aidx-cli
+module github.com/eureka-corp/aidx-cli
 
 go 1.25.0
 

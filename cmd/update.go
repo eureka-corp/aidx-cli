@@ -7,8 +7,8 @@ import (
 
 	"github.com/creativeprojects/go-selfupdate"
 	"github.com/spf13/cobra"
-	"github.com/xgarcia/aidx-cli/pkg"
-	"github.com/xgarcia/aidx-cli/pkg/output"
+	"github.com/eureka-corp/aidx-cli/pkg"
+	"github.com/eureka-corp/aidx-cli/pkg/output"
 )
 
 var updateCmd = &cobra.Command{
@@ -47,7 +47,7 @@ func runUpdate(ctx context.Context) error {
 		return fmt.Errorf("create updater: %w", err)
 	}
 
-	latest, found, err := updater.DetectLatest(ctx, selfupdate.NewRepositorySlug("xgarcia", "aidx-cli"))
+	latest, found, err := updater.DetectLatest(ctx, selfupdate.NewRepositorySlug("eureka-corp", "aidx-cli"))
 	if err != nil || !found {
 		return fmt.Errorf("detect latest version: %w", err)
 	}

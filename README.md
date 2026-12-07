@@ -23,7 +23,7 @@ machine until you run `aidx push`.
 ### One-liner (macOS / Linux)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/xgarcia/aidx-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/eureka-corp/aidx-cli/main/install.sh | bash
 ```
 
 This downloads the right binary for your OS/arch into `~/.local/bin`. Override the
@@ -32,7 +32,7 @@ location with `AIDX_INSTALL_DIR`, or pin a version with `AIDX_VERSION=v0.1.0`.
 ### Manual download
 
 Grab the archive for your platform from the
-[Releases](https://github.com/xgarcia/aidx-cli/releases) page, extract it, and put
+[Releases](https://github.com/eureka-corp/aidx-cli/releases) page, extract it, and put
 the `aidx` binary on your `PATH`:
 
 | Platform | Asset |
@@ -51,7 +51,7 @@ Every release ships a `checksums.txt` for verification.
 Requires [Go 1.25+](https://go.dev/dl/).
 
 ```bash
-git clone https://github.com/xgarcia/aidx-cli.git
+git clone https://github.com/eureka-corp/aidx-cli.git
 cd aidx-cli
 make install        # builds and copies to ~/.local/bin
 ```

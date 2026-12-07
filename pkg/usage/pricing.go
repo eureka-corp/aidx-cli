@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xgarcia/aidx-cli/pkg/config"
+	"github.com/eureka-corp/aidx-cli/pkg/config"
 )
 
 const (

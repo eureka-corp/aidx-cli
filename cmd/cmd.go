@@ -11,10 +11,10 @@ import (
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
 	"github.com/spf13/cobra"
-	"github.com/xgarcia/aidx-cli/pkg"
-	"github.com/xgarcia/aidx-cli/pkg/config"
-	"github.com/xgarcia/aidx-cli/pkg/telemetry"
-	"github.com/xgarcia/aidx-cli/pkg/version"
+	"github.com/eureka-corp/aidx-cli/pkg"
+	"github.com/eureka-corp/aidx-cli/pkg/config"
+	"github.com/eureka-corp/aidx-cli/pkg/telemetry"
+	"github.com/eureka-corp/aidx-cli/pkg/version"
 )
 
 var rootCmd = &cobra.Command{

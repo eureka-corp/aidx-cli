@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/xgarcia/aidx-cli/cmd"
+	"github.com/eureka-corp/aidx-cli/cmd"
 )
 
 func main() {

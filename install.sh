@@ -1,14 +1,15 @@
-#!/usr/bin/env bash
+#!/bin/sh
 # aidx installer — downloads the latest release binary for your OS/arch.
 #
-#   curl -fsSL https://raw.githubusercontent.com/xgarcia/aidx-cli/main/install.sh | bash
+#   curl -fsSL https://aidx.erk.im/install.sh | sh
 #
 # Env overrides:
 #   AIDX_INSTALL_DIR   install location (default: $HOME/.local/bin)
 #   AIDX_VERSION       specific version tag, e.g. v0.1.0 (default: latest)
-set -euo pipefail
+# POSIX sh only: the documented one-liner pipes this into `sh` (dash on Debian/Ubuntu).
+set -eu
 
-REPO="xgarcia/aidx-cli"
+REPO="eureka-corp/aidx-cli"
 INSTALL_DIR="${AIDX_INSTALL_DIR:-$HOME/.local/bin}"
 VERSION="${AIDX_VERSION:-latest}"
 

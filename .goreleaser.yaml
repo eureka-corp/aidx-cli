@@ -20,9 +20,9 @@ builds:
       - arm64
     ldflags:
       - -s -w
-      - -X github.com/xgarcia/aidx-cli/pkg.BuildVersion={{.Version}}
-      - -X github.com/xgarcia/aidx-cli/pkg.BuildCommit={{.ShortCommit}}
-      - -X github.com/xgarcia/aidx-cli/pkg.BuildTime={{.Timestamp}}
+      - -X github.com/eureka-corp/aidx-cli/pkg.BuildVersion={{.Version}}
+      - -X github.com/eureka-corp/aidx-cli/pkg.BuildCommit={{.ShortCommit}}
+      - -X github.com/eureka-corp/aidx-cli/pkg.BuildTime={{.Timestamp}}
 
 archives:
   - # tar.gz everywhere except Windows, which gets a zip.
@@ -48,11 +48,11 @@ release:
 
     ### Install
     ```bash
-    curl -fsSL https://raw.githubusercontent.com/xgarcia/aidx-cli/main/install.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/eureka-corp/aidx-cli/main/install.sh | bash
     ```
   footer: |
     ---
-    **Full Changelog**: https://github.com/xgarcia/aidx-cli/compare/{{ .PreviousTag }}...{{ .Tag }}
+    **Full Changelog**: https://github.com/eureka-corp/aidx-cli/compare/{{ .PreviousTag }}...{{ .Tag }}
 
 changelog:
   sort: asc

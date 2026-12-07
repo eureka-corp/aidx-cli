@@ -2,7 +2,7 @@ package cmd
 
 import (
 	"github.com/spf13/cobra"
-	"github.com/xgarcia/aidx-cli/pkg"
+	"github.com/eureka-corp/aidx-cli/pkg"
 )
 
 var versionCmd = &cobra.Command{
