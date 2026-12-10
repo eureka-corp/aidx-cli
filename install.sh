@@ -31,8 +31,9 @@ done
 
 # Resolve the release tag.
 if [ "$VERSION" = "latest" ]; then
+  # sed reads the whole response; an early-exit grep makes curl print error 23.
   TAG=$(curl -fsSL "https://api.github.com/repos/${REPO}/releases/latest" \
-    | grep -m1 '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+    | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -n 1)
   [ -n "$TAG" ] || { echo "Error: could not resolve latest release." >&2; exit 1; }
 else
   TAG="$VERSION"
